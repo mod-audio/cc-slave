@@ -192,7 +192,7 @@ option_t **options_list_create(uint8_t items_count)
 
     if (list)
     {
-        for (int i = 0, j = 0; i < OPTIONS_MAX_ITEMS; i++)
+        for (int i = 0, j = 0; i < OPTIONS_MAX_ITEMS && j < items_count; i++)
         {
             if (all_items[i].label.size == 0)
             {
