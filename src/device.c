@@ -92,7 +92,7 @@ void cc_device_actuator_add(cc_device_t *device, cc_actuator_t *actuator)
     device->actuators_count++;
 }
 
-#if MAX_ACTUATORGROUPS != 0
+#if CC_MAX_ACTUATORGROUPS != 0
 void cc_device_actuatorgroup_add(cc_device_t *device, cc_actuatorgroup_t *actuatorgroup)
 {
     if (device->actuatorgroups_count >= CC_MAX_ACTUATORGROUPS)
